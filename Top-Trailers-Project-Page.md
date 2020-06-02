@@ -26,7 +26,8 @@ ALL (/movies)
 
 MODELS:
 
-Movie: ID, Name, Director, Year, (stretch goal Rank)
+Movie: ID, Name, Director, Year
+
 Comments: text, movieid
 
 
