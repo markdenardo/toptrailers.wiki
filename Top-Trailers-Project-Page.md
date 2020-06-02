@@ -32,10 +32,15 @@ Comments: text, movieid
 
 
 FETCH CALLS
+
 API/movies (GET/POST)
+
 API/movies/id
+
 API/movies/rank/id (GET)
+
 API/home (GET)
+
 API/movies/topten (GET)
 
 ARCHITECTURE (WIP)
