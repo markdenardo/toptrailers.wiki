@@ -17,12 +17,11 @@ HOME (/home)
 -and show the number 1 trailer
 
 CAROUSEL (/topten)
--view movie trailer videos in a listed format, which is a sidescrolling carousel (can go L/R) w a click/drag
+-view movie trailer videos in a listed format, which is a side-scrolling carousel (can go L/R) w a click/drag
 
 ALL (/movies)
 -submit a trailer, adding the Name, Director, and url
-<!-- -up/down vote trailers in a top 10 list (only 10), -->
--add commments to a trailer, 
+-add comments to a trailer, 
 -view a full list of submitted trailers from all users (more than 10) 
 
 MODELS:
@@ -38,7 +37,7 @@ API/movies/rank/id (GET)
 API/home (GET)
 API/movies/topten (GET)
 
-Component Breakdown
+ARCHITECTURE (WIP)
 
 HOME
 
@@ -62,7 +61,6 @@ TOPTEN(first submitted video)
 ALL
     <List /> all films w a link to a show page (modified HOME PAGE w the film and it's rank)
         <Comments /> Presentational
-        <Upvote/Downvote/> Functional
 
 REDUX ACTIONS:
 
@@ -71,5 +69,3 @@ REDUX ACTIONS:
     GET_TOPTEN (gets top ten)
     ADD_MOVIE (POST movie)
     ADD_COMMENT (POST comment)
-    <!-- UPVOTE_MOVIE (increase rank of MOVIE) -->
-    <!-- DOWNVOTE_MOVIE (decrease rank of MOVIE) -->
