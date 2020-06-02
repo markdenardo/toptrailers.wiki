@@ -4,7 +4,7 @@ Link to the React/Redux frontend: https://github.com/markdenardo/tt-app
 
 Link to the Ruby/Rails backend: https://github.com/markdenardo/tt-api
 
-top-trailers 
+DESIGN DOC:
 
 this application is a video player and sharing platform in react-redux which allows a user to 
 
